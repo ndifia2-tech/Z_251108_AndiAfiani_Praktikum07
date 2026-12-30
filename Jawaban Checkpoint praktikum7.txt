@@ -1,0 +1,15 @@
+jawaban chekpoint praktikum7, pertanyaan 1,2,3 dan 4
+
+1. Karena service token merupakan kredensial rahasia milik owner yang digunakan aplikasi untuk mengakses layanan API. SharedPreferences tidak aman untuk menyimpan rahasia karena dapat diakses jika penyimpanan aplikasi berhasil diekstrak.
+
+2. Karena setiap mahasiswa memiliki akun owner dan service token masing-masing. Email member hanya harus unik dalam satu akun owner, bukan secara global di seluruh sistem.
+
+3.APK lama masih menyimpan service token sebelumnya sehingga permintaan API yang membutuhkan token tersebut dapat gagal. APK perlu dibangun ulang menggunakan service token yang baru.
+
+4. Langkah yang benar adalah login menggunakan akun owner yang sudah terdaftar, kemudian melakukan rotasi service token jika fitur tersebut tersedia.
+
+Alasannya:
+- Tidak perlu mendaftar akun owner baru.
+- Tidak boleh menggunakan akun mahasiswa lain.
+- Rotasi menghasilkan service token baru untuk akun owner sendiri.
+- Token baru harus dimasukkan ke konfigurasi proyek dan APK dibangun ulang.
